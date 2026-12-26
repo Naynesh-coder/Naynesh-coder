@@ -96,7 +96,7 @@ I continuously explore AI Engineering, System Design, Cloud Computing, and DevOp
 
 | Project | Description | Technologies |
 | --- | --- | --- |
-| **BUYNEST** | Full-stack marketplace project | MERN Stack |
+| **BUYNEST** | Hyperlocal E-commerce Platform | React, TypeScript, Vite, Tailwind CSS, Supabase |
 | **SkyMart** | E-commerce web application | React, Tailwind CSS |
 | **Ease UI** | Reusable UI component library | React, TypeScript |
 | **Frontend Projects** | Collection of frontend practice projects | HTML, CSS, JavaScript |
