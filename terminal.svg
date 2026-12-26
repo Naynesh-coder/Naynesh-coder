@@ -74,7 +74,7 @@
 
   <!-- Featured projects -->
   <text x="430" y="98" class="accent">Featured projects</text>
-  <text x="430" y="122"><tspan class="dim">js   </tspan>BUYNEST</text>
+  <text x="430" y="122"><tspan class="dim">ts   </tspan>BUYNEST</text>
   <text x="430" y="144"><tspan class="dim">js   </tspan>SkyMart</text>
   <text x="430" y="166"><tspan class="dim">ts   </tspan>Ease UI</text>
   <text x="430" y="184" class="dim">... more in my repositories</text>
