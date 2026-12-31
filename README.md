@@ -39,10 +39,20 @@ I continuously explore AI Engineering, System Design, Cloud Computing, and DevOp
 
 ## 🌐 Socials
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.com/users/1356957928728297632)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naynesh-zade-18780b277/)
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@naineshzade1)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nayneshzade@gmail.com)
+<div align="left">
+  <a href="https://www.linkedin.com/in/naynesh-zade-18780b277/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://discord.com/users/1356957928728297632" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30" width="40" />
+  </a>
+  <a href="https://medium.com/@naineshzade1" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Medium" height="30" width="40" />
+  </a>
+  <a href="mailto:nayneshzade@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
 
 ## 💻 Tech Stack
 
@@ -114,7 +124,7 @@ Explore my [GitHub repositories](https://github.com/Naynesh-coder?tab=repositori
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Naynesh-coder&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Most used programming languages" />
 </div>
 
-## ## 🎯 Currently Learning & Improving
+## 🎯 Currently Learning & Improving
 
 - Building scalable AI-powered full-stack applications
 - Integrating Generative AI, LLMs, and AI APIs into web applications
